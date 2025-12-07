@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PT ONLINE</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+
+  <!-- Header -->
+  <header class="bg-[#022135] text-white p-4 shadow-md">
+    <div class="container mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-bold">PT Online</h1>
+      <nav class="space-x-4">
+        <a href="./index.html" class="hover:text-gray-300">Bosh sahifa</a>
+        <a href="./hayvonlar.html" class="hover:text-gray-300">Hayvonlar</a>
+        <a href="./mahsulotlar.html" class="hover:text-gray-300">Mahsulotlar</a>
+        <a href="./veterenar.html" class="hover:text-gray-300">Veterinarlar</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="bg-[#022135] text-white py-20">
+    <div class="container mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-4">Hayvonlar uchun mahsulotlar</h2>
+      <p class="text-lg mb-6">Sizning uy hayvoningiz uchun eng sifatli mahsulotlar</p>
+      <a href="#products" class="bg-white text-blue-600 font-semibold px-6 py-3 rounded hover:bg-gray-100">Mahsulotlarga o'tish</a>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section id="products" class="py-16">
+    <div class="container mx-auto text-center">
+      <h3 class="text-3xl font-bold mb-8">Bizning Mahsulotlarimiz</h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+        
+        <!-- Product Item 1 -->
+        <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition flex flex-col items-center">
+          <img src="./d424psdsp2tj49o7pqjg.jpg" alt="Mahsulot 1" class="mx-auto mb-4 rounded h-40 object-contain">
+          <h4 class="text-xl font-semibold mb-2">Itlar uchun ovqat</h4>
+          <p class="text-gray-700 mb-4">Sifatli va to‘liq ovqat itlar uchun.</p>
+          <span class="font-bold text-blue-600 mb-4">50,000 so'm</span>
+          <button onclick="alert('Itlar uchun ovqatni sotib olindi');" class="bg-[#022135] text-white py-2 px-4 rounded hover:bg-blue-700 w-full">Sotib olish</button>
+        </div>
+
+        <!-- Product Item 2 -->
+        <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition flex flex-col items-center">
+          <img src="./cug5sqtht56sc95ci15g.jpg" alt="Mahsulot 2" class="mx-auto mb-4 rounded h-40 object-contain">
+          <h4 class="text-xl font-semibold mb-2">Mushuklar uchun o‘yinchoq</h4>
+          <p class="text-gray-700 mb-4">Mushuklaringizni xursand qiladigan o‘yinchoq.</p>
+          <span class="font-bold text-blue-600 mb-4">20,000 so'm</span>
+          <button onclick="alert('Mushuklar uchun o‘yinchoq sotib olindi');" class="bg-[#022135] text-white py-2 px-4 rounded hover:bg-blue-700 w-full">Sotib olish</button>
+        </div>
+
+        <!-- Product Item 3 -->
+        <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition flex flex-col items-center">
+          <img src="./ci04vo540v9pplt3a5ug.jpg" alt="Mahsulot 3" class="mx-auto mb-4 rounded h-40 object-contain">
+          <h4 class="text-xl font-semibold mb-2">Quyonlar uchun ozuqa</h4>
+          <p class="text-gray-700 mb-4">Sog‘lom va to‘liq ozuqa quyonlar uchun.</p>
+          <span class="font-bold text-blue-600 mb-4">30,000 so'm</span>
+          <button onclick="alert('Quyonlar uchun ozuqa sotib olindi');" class="bg-[#022135] text-white py-2 px-4 rounded hover:bg-blue-700 w-full">Sotib olish</button>
+        </div>
+
+        <!-- Product Item 4 -->
+        <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition flex flex-col items-center">
+          <img src="./190_110_vLohpkMKStib_1.jpg" alt="Mahsulot 4" class="mx-auto mb-4 rounded h-40 object-contain">
+          <h4 class="text-xl font-semibold mb-2">Parrandalar uchun oziq</h4>
+          <p class="text-gray-700 mb-4">Sifatli va to‘liq oziq parranda uchun.</p>
+          <span class="font-bold text-blue-600 mb-4">25,000 so'm</span>
+          <button onclick="alert('Parrandalar uchun oziq sotib olindi');" class="bg-[#022135] text-white py-2 px-4 rounded hover:bg-blue-700 w-full">Sotib olish</button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#022135] text-white py-6 mt-10">
+    <div class="container mx-auto text-center">
+      &copy; 2025 Hayvonlar Bozori. Barcha huquqlar himoyalangan.
+    </div>
+  </footer>
+
+</body>
+</html>
